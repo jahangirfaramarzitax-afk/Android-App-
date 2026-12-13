@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bi_navy_bg">#071022</color>
+    <color name="bi_navy_surface">#0B1730</color>
+    <color name="bi_gold">#FFDF00</color>
+    <color name="bi_green">#009C3B</color>
+    <color name="bi_blue">#002776</color>
+    <color name="bi_text_primary">#F8FAFC</color>
+    <color name="bi_text_muted">#9FB3D4</color>
+</resources>

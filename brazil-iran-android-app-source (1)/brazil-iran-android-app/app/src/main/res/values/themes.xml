@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BrazilIran.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bi_navy_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.BrazilIran</item>
+    </style>
+
+    <style name="Theme.BrazilIran" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/bi_navy_bg</item>
+        <item name="android:statusBarColor">@color/bi_navy_bg</item>
+        <item name="android:navigationBarColor">@color/bi_navy_bg</item>
+        <item name="colorPrimary">@color/bi_gold</item>
+        <item name="colorSecondary">@color/bi_green</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ir.braziliran.app">برزیل ایران</string>
+    <!-- آدرس سایت وردپرسی خود را در خط زیر وارد کنید (با https) -->
+    <string name="site_url">https://braziliran.ir/</string>
+    <string name="splash_tagline">پایگاه رسمی هواداران صنعت نفت آبادان · از ۱۳۵۱</string>
+    <string name="offline_title">اتصال اینترنت برقرار نیست</string>
+    <string name="offline_message">لطفاً اتصال اینترنت گوشی را بررسی کرده و دوباره تلاش کنید.</string>
+    <string name="retry_button">تلاش مجدد</string>
+</resources>
